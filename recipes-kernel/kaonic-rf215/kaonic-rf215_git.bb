@@ -13,9 +13,9 @@ FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
 
 inherit module
 
-PV = "0.1.0+git${SRCPV}"
+PV = "0.1.1+git${SRCPV}"
 SRC_URI = "git://github.com/BeechatNetworkSystemsLtd/kaonic-rf215.git;protocol=https;branch=main"
-SRCREV = "b8a1d968b3ea2d01955371bc7d7c8ccf7c24a7c8"
+SRCREV = "d0ccdccb5c3b08197653c5679367da9a21f8ff5b"
 
 SRC_URI += " \
     file://70-kaonic-rf215.rules.in \

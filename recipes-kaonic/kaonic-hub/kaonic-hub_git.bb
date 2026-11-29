@@ -15,9 +15,9 @@ SRC_URI = " \
     file://kaonic-hub.service \
     file://kaonic-hub-installer.service \
 "
-SRCREV = "3c74d2d5460b38c15536440a87ea1408a8c7f29c"
+SRCREV = "56a5d66005725ecd0ec01fbc3664201fdb392620"
 
-PV = "0.3.2+git"
+PV = "0.3.6+git"
 
 S = "${WORKDIR}/git"
 WEBUI = "${S}/resources/kaonic-webui"

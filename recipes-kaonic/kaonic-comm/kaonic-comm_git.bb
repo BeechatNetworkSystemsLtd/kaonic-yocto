@@ -16,10 +16,10 @@ INSANE_SKIP:${PN} += "already-stripped"
 
 inherit cargo_bin systemd pkgconfig
 
-PV = "0.2.5+git"
+PV = "0.2.6+git"
 PR = "r5"
 SRC_URI = "gitsm://github.com/BeechatNetworkSystemsLtd/kaonic-radio.git;protocol=https;branch=main;"
-SRCREV = "5f268fcb5beab4b3481081e7b66364b42de829a2"
+SRCREV = "8400a41ce8f9494a62ba469c1d8af2875c0fc1f5"
 
 do_compile[network] = "1"
 
