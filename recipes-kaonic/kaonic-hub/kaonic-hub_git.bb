@@ -15,7 +15,7 @@ SRC_URI = " \
     file://kaonic-hub.service \
     file://kaonic-hub-installer.service \
 "
-SRCREV = "56a5d66005725ecd0ec01fbc3664201fdb392620"
+SRCREV = "a120a2ed7ddbcc0ab26c5e2daba2ef5cda17a079"
 
 PV = "0.3.6+git"
 
